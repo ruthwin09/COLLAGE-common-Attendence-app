@@ -1,0 +1,18 @@
+:root{--brand:#006955;font:16px/1.5 system-ui;color:#182f34;background:#f3f6f5}
+*{box-sizing:border-box}body,h1,h2,p{margin:0}header{background:#132e32;color:white}
+header div,main{width:min(1060px,92%);margin:auto}header div,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header div{height:72px;font-size:20px;letter-spacing:-.6px}i{display:inline-block;background:#bded97;color:#163631;border-radius:10px;padding:2px 9px;margin-right:6px}
+main{padding:32px 0 70px}h1{font-size:clamp(28px,5vw,42px);letter-spacing:-1.5px;line-height:1.2;overflow-wrap:anywhere}h2{font-size:19px;margin-bottom:14px}
+p,small{color:#567071}small{display:block;font-size:13px}article{background:white;border:1px solid #dce6e2;border-radius:18px;padding:24px;min-width:0;overflow-wrap:anywhere;margin-top:20px}
+.grid{display:grid;grid-template-columns:1.55fr 1fr;gap:20px;align-items:start}
+label{display:block;font-size:14px;font-weight:600;margin:12px 0}
+input,select,button,a{font:inherit;padding:11px 14px;border:1px solid #ccd9d6;border-radius:10px;background:white;color:inherit}
+input,select{width:100%;margin-top:5px;font-size:16px}input[type=color]{height:48px;padding:5px}
+button,a{display:inline-block;text-decoration:none;cursor:pointer;background:var(--brand);color:white;font-weight:600;border:0;margin-top:8px}
+button:hover,a:hover{filter:brightness(.9)}button:disabled{opacity:.5}#exit{background:#ffffff19;font-size:14px;margin:0}
+.row{border-top:1px solid #e5ece9;padding:13px 0}.row label{display:inline-block;margin:0 0 0 6px;cursor:pointer}
+input[type=radio]{position:absolute;opacity:0;width:1px}span{display:inline-block;padding:8px 11px;border-radius:9px;background:#edf2f1;font-size:14px}
+input:checked+span,.yes{background:#d6f6df;color:#125e42}input[value=no]:checked+span,.no{background:#ffe4dc;color:#992f19}
+input:focus-visible+span{outline:2px solid}b{font-size:38px;letter-spacing:-1px}.login{max-width:430px;margin:7vh auto;border-top:6px solid var(--brand);padding:32px}.login button{width:100%}
+#notice:not(:empty){position:sticky;top:10px;z-index:2;background:#fff0cb;padding:14px;border-radius:12px;margin-bottom:15px}
+@media(max-width:720px){.grid{display:block}article{padding:17px}main{padding-top:20px}}
